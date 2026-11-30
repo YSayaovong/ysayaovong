@@ -36,3 +36,16 @@ Engineering design, release checking, configuration/documentation validation, CA
 **Milwaukee Area Technical College** — AAS, Mechanical Design Technology, April 2021
 
 Run `python check_portfolio.py` to verify the portfolio’s local assets, navigation, and featured project links.
+
+## Engineering systems practice labs
+
+AI-assisted independent labs using synthetic inputs. These are learning artifacts; hands-on execution and personal verification are pending.
+
+| Lab | Competency | Evidence to collect |
+|---|---|---|
+| [CAD support desk](https://github.com/YSayaovong/Creo-CAD-Application-Support-Toolkit/blob/main/labs/support-desk.html) | Incident triage and resolution | Exported ticket history |
+| [PowerShell diagnostics](https://github.com/YSayaovong/Creo-CAD-Application-Support-Toolkit/blob/main/labs/Get-CadDiagnostics.ps1) | Configuration inspection | Diagnostic JSON report |
+| [SQL reconciliation](https://github.com/YSayaovong/Engineering-BOM-Validation-System/blob/main/labs/reconcile.sql) | Duplicate and revision analysis | Query results |
+| [PLM configuration control](https://github.com/YSayaovong/Engineering-Change-Revision-Tracker/blob/main/labs/plm-practice.md) | Change lifecycle and audit | Workflow history and negative tests |
+
+These labs do not establish production Windchill, ServiceNow or Jira administration experience.
